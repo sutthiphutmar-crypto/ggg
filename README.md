@@ -56,7 +56,7 @@ input[type=text],input[type=number],input[type=time],input[type=password]{width:
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fmt=m=>{const h=Math.floor(m/60);return h?h+' ชม. '+Math.round(m%60)+' นาที':Math.round(m)+' นาที'};
-const FIXED_KEY=''; // ใส่ Google API key ระหว่างเครื่องหมายคำพูดตรงนี้ เช่น 'AIza...' (เว้นว่างไว้ = ให้กรอกในหน้าเว็บ)
+const FIXED_KEY='AIzaSyBbTP4_oBydTpvN_F3M3g5rlAH4yFQGSVU'; // ใส่ Google API key ระหว่างเครื่องหมายคำพูดตรงนี้ เช่น 'AIza...' (เว้นว่างไว้ = ให้กรอกในหน้าเว็บ)
 let KEY=FIXED_KEY;try{if(!KEY)KEY=localStorage.getItem('gk')||''}catch(e){}
 let map,Poly,Circ,Adv,S=[],line=null,mk=[],tok=0,pos=null,meM=null,meC=null,watching=false,R=[],tm;
 const H=fm=>({'Content-Type':'application/json','X-Goog-Api-Key':KEY,'X-Goog-FieldMask':fm});
